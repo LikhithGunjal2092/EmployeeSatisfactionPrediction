@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: employee-satisfaction
+Version: 0.0.1
+Summary: Deep learning pipeline for employee satisfaction prediction
+Requires-Python: >=3.9
